@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-22T16:29:34.153Z",
+  "lastUpdated": "2026-10-22T22:49:17.270Z",
   "strategies": [
     {
       "name": "Global Macro",
@@ -31,17 +31,17 @@
     },
     {
       "name": "Market Neutral L/S",
-      "showPositions": true,
+      "showPositions": false,
       "showWeights": false,
       "positions": [],
-      "note": "*No current live positions."
+      "note": ""
     },
     {
       "name": "Discretionary Macro",
-      "showPositions": true,
+      "showPositions": false,
       "showWeights": false,
       "positions": [],
-      "note": "*No current live positions. "
+      "note": ""
     }
   ]
 }
