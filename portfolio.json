@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-08-05T13:00:30.671Z",
+  "lastUpdated": "2026-10-22T16:29:34.153Z",
   "strategies": [
     {
       "name": "Global Macro",
@@ -7,25 +7,24 @@
       "showWeights": false,
       "positions": [
         {
-          "ticker": "S&P 500",
+          "ticker": "US Equity",
           "direction": "long",
           "weight": ""
         },
         {
-          "ticker": "Gold",
-          "direction": "long"
+          "ticker": "Oil ",
+          "direction": "long",
+          "weight": ""
         },
         {
-          "ticker": "WTI Oil",
-          "direction": "long"
+          "ticker": "EUR",
+          "direction": "short",
+          "weight": ""
         },
         {
           "ticker": "BTC",
-          "direction": "long"
-        },
-        {
-          "ticker": "EUR/USD",
-          "direction": "long"
+          "direction": "long",
+          "weight": ""
         }
       ],
       "note": ""
@@ -34,46 +33,15 @@
       "name": "Market Neutral L/S",
       "showPositions": true,
       "showWeights": false,
-      "positions": [
-        {
-          "ticker": "TTWO",
-          "direction": "long",
-          "weight": "24.00%"
-        },
-        {
-          "ticker": "EA",
-          "direction": "short",
-          "weight": "24.74%"
-        },
-        {
-          "ticker": "HSY",
-          "direction": "long",
-          "weight": "2.22%"
-        },
-        {
-          "ticker": "KHC",
-          "direction": "short",
-          "weight": "2.90%"
-        },
-        {
-          "ticker": "ICE",
-          "direction": "long",
-          "weight": "23.16%"
-        },
-        {
-          "ticker": "MTB",
-          "direction": "short",
-          "weight": "22.36%"
-        }
-      ],
-      "note": "*All positions represent equivalent exposure from our real portfolio"
+      "positions": [],
+      "note": "*No current live positions."
     },
     {
       "name": "Discretionary Macro",
       "showPositions": true,
       "showWeights": false,
       "positions": [],
-      "note": "*Discretionary Macro plays with FX & Equity options and stricter risk limits. No Active exposure for now. "
+      "note": "*No current live positions. "
     }
   ]
 }
