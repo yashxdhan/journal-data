@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-22T23:01:18.132Z",
+  "lastUpdated": "2026-12-01T19:38:29.563Z",
   "strategies": [
     {
       "name": "Global Macro",
@@ -7,12 +7,12 @@
       "showWeights": false,
       "positions": [
         {
-          "ticker": "US Equity",
+          "ticker": "SPY",
           "direction": "long",
           "weight": ""
         },
         {
-          "ticker": "Oil ",
+          "ticker": "OIL ",
           "direction": "long",
           "weight": ""
         },
